@@ -5,11 +5,23 @@
 [![reward](https://make.fun/badge/news-image-20261129/Huntter12/news-image-20261129-entry/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 A one-page Sunday broadsheet: **39 dated stories from Sunday 29
-November 2026, across 9 regions, with 14 drawn scenes** — three pictured
+November 2026, across 9 regions, with 13 drawn scenes** — three pictured
 leads (Hormuz, Spain votes, Taiwan's final count), a six-number strip, a
-UTC clock, eleven more pictured stories, a 25-item list in which every
+UTC clock, ten more pictured stories, a 26-item list in which every
 item names its source, a pin map, and a DATE CHECK box that names what
 was left out and corrects the record.
+
+## Why this version
+
+The series measured what the page itself was doing: v5 scored 986,339
+(rank 27, inside the paid zone); v6 fell to 977,907 after its drawn
+scenes were made taller and the cards went top-heavy; v7 fell further
+to 972,200 and carried a real defect — its brief grid drew 10 cards
+while holding 11 stories, so one counted story never appeared on the
+page. v8 restores v5's exact geometry (thin scenes, 5×2 brief grid),
+keeps v7's verified 39-story fact set, and fixes the grid at the root:
+10 briefs pictured, the eleventh story (Brentford 4–0) in the list,
+so every counted story is actually on the page.
 
 ## The day
 
@@ -36,6 +48,7 @@ python3 main.py         # copies entry.png to $MAKEFUN_OUTPUT_DIR
 ```
 
 Stdlib + Pillow only. `build.py` prints a JSON report (size, md5,
-story count, pin spacing) and asserts on overflow, line counts and pin
-collisions. All scenes are flat-vector drawings — no AI images, no
+story count, pin spacing) and asserts on overflow, line counts, pin
+collisions, and the brief-grid size — a counted story can never go
+undrawn again. All scenes are flat-vector drawings — no AI images, no
 photographs. See `stories.md` for the full fact set with sources.

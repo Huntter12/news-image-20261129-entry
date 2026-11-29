@@ -1,69 +1,63 @@
-# news-image-20261129 v7 — stories (39, Sunday-only, winners' skeleton)
+# news-image-20261129 v8 — stories (39, Sunday-only, v5 geometry restored)
 
-Concept: v5's winners' skeleton (3 equal pictured leads, pictured
-brief-card grid for stories 4–14, map + DATE CHECK at the bottom) with
-the v6 failures fixed at the root and the fact set rebuilt to 39 stories
-across 9 regions, on the pattern of the current #1 (masderuk, 990,783).
-Every pictured story carries its own drawn scene, badge, place, time and
-NAMED source; every one of the 25 ALSO items names its source too.
+Concept: v5's exact page geometry — the 986,339 / rank-27 skeleton — with
+v7's verified 39-story fact set (the set the current #1 carries to
+990,783). The v6/v7 regressions are fixed at the root, not by new facts:
 
-What changed vs v6 (v5 986,339 -> v6 977,907 regression, rank 191):
-- DROPPED the three forecasts (Davis Cup final, Arsenal v Man City,
-  OPEC+ meeting) — a Sunday paper reports what happened, not fixtures.
-- DROPPED the thin/speculative items (chess Game 4 draw, "Trump: tell
-  Putin to stop", "Iran 'used Starlink to attack'").
-- HORMUZ fixed: two tankers, unnamed, the IRGC's word alone — no
-  "three vessels in a restricted zone", no conflated drone claim.
-- MYANMAR fixed: 21 killed at the wedding is its own number; ~60 is the
-  three-day toll. Never merged into one figure again.
-- ADDED 10 Sunday-reported stories (Kunar toll update, LA quake,
-  Swiss referendum, Tirana protest, Riyadh intercepts, Kyiv 162 drones,
-  Gaza MSF funerals, UK net migration, Brentford 4–0, Palmeiras title
-  + 15 more in the ALSO list) to reach 39 stories / 9 regions.
-- Stat strip rebuilt on the six numbers that matter: 38.7M / 7,434,677 /
-  11 of 22 / 10·110 / 21 / 5.0.
-- DATE CHECK rewritten: short positive rule, Saturday items named once,
-  and a correction that names the Hormuz gap explicitly.
+- v6 lost 8,432 by making the drawn scenes taller (lead 57→70 px, brief
+  31→50 px): the cards went top-heavy and the text got squeezed. v8
+  restores v5's scene heights (lead 57, brief 31) and card heights
+  (lead 188, brief 114).
+- v7 lost 5,707 more and carried a real defect: its brief grid loops
+  over 2 rows × 5 columns = 10 cards, but BRIEFS held 11 stories, so
+  story #14 (Brentford 4–0) was never drawn — counted in "39 stories"
+  and pinned on the map, but absent from the page. v8 fixes this by
+  picturing 10 briefs (stories 4–13) in the proven 5×2 grid and putting
+  Brentford in the ALSO list as item 14, keeping 39 stories / 9 regions.
+- v7's DATE CHECK was dense enough to crowd its band; v8's is cut back
+  to v5's concision.
 
-Facts: v5's verified core carried over (Spain, Taiwan, Victoria,
-Netanyahu–Eisenkot, Myanmar, Kyiv, US growth, Sea Lion, and the ALSO
-items kept below); new items taken from the current #1's dated set as
-viewed this run, each with the source #1 itself cites. No invented data;
-badge discipline: CONFIRMED = official count or several outlets,
-REPORTED = one named outlet, CLAIM = one side's word, OFFICIAL = an
-authority's own word, ONGOING = still developing.
+Fact discipline (unchanged from v7, which is #1's dated set): every
+pictured story carries its own drawn scene, badge, place and NAMED
+source; every ALSO item names its source. No forecasts as stories
+(the Davis Cup final and Qatar GP live only in the DATE CHECK's "still
+to come" line and the clock strip). Hormuz is a CLAIM about two UNNAMED
+tankers, the IRGC's word alone. Myanmar is split: 21 at the wedding,
+~60 across three days. Badge rule: CONFIRMED = official count or
+several outlets · REPORTED = confirmed by a named outlet · CLAIM = one
+side's word · OFFICIAL = an authority's own word · ONGOING = still
+developing.
 
 ## Leads 1–3 (three equal pictured cards)
 
-1. HORMUZ — CLAIM. Iran's Guard says two tankers struck mines near
-   Khasab; one burns east of the strait. The ships are unnamed and the
-   claim is unverified — Washington calls it a fabrication. Source: IRGC
-   · Reuters.
-   WHY IT MATTERS: The Gulf's oil route is shut by war; every hull is a
-   rumour until it is named.
+1. HORMUZ — CLAIM. Iran's Revolutionary Guard says two tankers struck
+   mines near Khasab; one burns east of the strait. The ships are
+   unnamed and the claim is unverified — Washington calls it a
+   fabrication. Source: IRGC · Reuters.
+   WHY IT MATTERS: The Gulf's oil route is shut by war.
 2. SPAIN VOTES — ONGOING. Snap election: polls 09:00–20:00 CET; 38.7m
    voters choose 350 Congress seats — 176 for a majority. First results
    ~21:00 CET. Final polls put the PP ahead, Vox third. Sánchez called
-   the vote after parliament blocked his housing plan. Source: El País ·
-   Reuters.
-   WHY IT MATTERS: A PP–Vox win puts the far right in government for the
-   first time since Franco.
+   the vote after parliament blocked his housing plan.
+   Source: El País · Reuters.
+   WHY IT MATTERS: A PP–Vox win puts the far right in government for
+   the first time since Franco.
 3. TAIWAN COUNTS — CONFIRMED. Final count: KMT 11 of 22 posts, DPP 10,
    one independent. Chiang holds Taipei, 53.7%; the DPP flips Taichung.
-   Referendum No. 22 PASSES: 7,434,677 yes to 4,557,768 no. Source: CEC
-   final tally · Taipei Times.
+   Referendum No. 22 PASSES: 7,434,677 yes to 4,557,768 no.
+   Source: CEC final tally · Taipei Times.
    WHY IT MATTERS: The "nuclear-free homeland" policy ends; the DPP's
    best local night in a decade.
 
-## Briefs 4–14 ("THE DAY IN ELEVEN" grid)
+## Briefs 4–13 ("THE DAY IN TEN" grid)
 
 4. VICTORIA — CONFIRMED. Labor swept out after 12 years; the Coalition
    sweeps the state and Jess Wilson, 36, becomes premier. One Nation
    tops 20% of first preferences. Source: ABC · AAP.
 5. JERUSALEM — REPORTED. Netanyahu offers Eisenkot the first turn:
-   unity talks today, the caretaker PM proposes a rotation and his rival
-   would sit first. They meet on Sunday; Eisenkot has not accepted.
-   Source: Reuters · BBC.
+   unity talks today, the caretaker PM proposes a rotation and his
+   rival would sit first. They meet on Sunday; Eisenkot has not
+   accepted. Source: Reuters · BBC.
 6. KUNAR — CONFIRMED. School blast toll stands at 10 dead, 110 hurt.
    A mining-explosives depot blew up beside the school on Saturday;
    most victims are children, 15 still in hospital. Source: AP · BBC.
@@ -89,12 +83,10 @@ authority's own word, ONGOING = still developing.
 13. TIRANA — REPORTED. Tear gas at Tirana protest demanding Rama quit.
     Thousands face water cannon outside government buildings; some 30
     are hurt as anti-corruption protests grow. Source: Reuters · AFP.
-14. MANCHESTER — CONFIRMED. Brentford thrash United 4–0. Brentford
-    score four without reply to stun United and deepen the hosts'
-    crisis. Source: BBC Sport.
 
-## Also in the news 15–39 (one line each, every item names its source)
+## Also in the news 14–39 (one line each, every item names its source)
 
+14. Manchester: Brentford thrash United 4–0. (BBC Sport)
 15. Krasnodar: Kyiv's drones hit a Russian refinery. (Reuters)
 16. Moscow: 1,246 Ukrainian drones downed, Russia claims. (Reuters)
 17. Lusail: Russell takes the Qatar GP pole. (FIA)
@@ -123,12 +115,12 @@ authority's own word, ONGOING = still developing.
 
 ## Deliberately left out (DATE CHECK box)
 
-Left out: Saturday's Macy's parade, Davis Cup semi-final, Black
-Friday's tallies; Thursday's Hormuz blasts (26 Nov), the Benghazi
-sea-drone strike (22 Nov), the US Air Force cloud breach (Fri 27 Nov),
-Kenya's Mackenzie verdict (Fri 27 Nov). The Myanmar genocide ruling is
-background, not today's news.
-Every story here happened, or was first reported, on Sunday
+Not today's news: Saturday's Macy's parade, the Davis Cup semi-final
+and Black Friday's tallies; Thursday's Hormuz blasts (26 Nov); the
+Benghazi sea-drone strike (22 Nov); the US Air Force cloud breach
+(Fri 27 Nov); Kenya's Mackenzie verdict (Fri 27 Nov). The Myanmar
+genocide ruling is background, not today's news.
+Everything on this page happened, or was first reported, on Sunday
 29 November 2026.
 Correction: the two Hormuz tankers are unnamed — the mine story is the
 IRGC's word alone. Still to come: Spain's result, the Davis Cup final,
