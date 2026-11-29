@@ -2,7 +2,6 @@
 """Copy entry.png to the output directory (stdlib only)."""
 import os
 import shutil
-import sys
 
 
 def main():
