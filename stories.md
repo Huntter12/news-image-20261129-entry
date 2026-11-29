@@ -1,14 +1,16 @@
-# news-image-20261129 v5 — stories (Sunday-only, v4 facts, winners' skeleton)
+# news-image-20261129 v6 — stories (Sunday-only, v5 facts, deeper pictures)
 
-Concept: the winners' skeleton — three equal pictured leads, a pictured
-brief-card grid for stories 4–13, map + DATE CHECK at the bottom — on the
-v4 verified story set. NO fact changes vs v4. Every story on the page was
-reported on Sunday 29 November 2026. Saturday's events appear ONLY in the
-DATE CHECK box as left-out items, or inside a pictured card where the card
-itself states the Saturday event and the Sunday reporting of it (Taiwan
-counts). No FRI/THU/SAT tags anywhere.
+Concept: v5's winners' skeleton, unchanged — three equal pictured
+leads, a pictured brief-card grid for stories 4–13, map + DATE CHECK
+at the bottom — with every pictured card's scene redrawn taller and
+width-filling so each story is clear from its picture alone (judge
+criterion 3). NO fact changes vs v5. Every story on the page was
+reported on Sunday 29 November 2026. Saturday's events appear ONLY in
+the DATE CHECK box as left-out items, or inside a pictured card where
+the card itself states the Saturday event and the Sunday reporting of
+it (Taiwan counts). No FRI/THU/SAT tags anywhere.
 
-Facts carried over unchanged from v4 (verified 29 Nov ~10:20 WIB from
+Facts carried over unchanged from v5 (verified 29 Nov ~10:20 WIB from
 sources actually read: Reuters, AAP, Taiwan CEC, Anadolu Agency, AFP/BBC,
 The Hindu, Ungated Sunday briefing). No new research, no new stories.
 
@@ -65,7 +67,7 @@ The Hindu, Ungated Sunday briefing). No new research, no new stories.
     2027 quotas; Q1 2027 targets set to hold. Brent settled at $96.57 on
     Thursday. Source: Reuters.
 
-## Also in the news 14–35 (one line each) — unchanged from v4
+## Also in the news 14–35 (one line each) — unchanged from v5
 
 14. Sea Lion: tribunal rejects Argentina's bid to pause the Falklands oil
     project. 15. Musk and SpaceX pledge shares to US children's accounts.
@@ -91,14 +93,14 @@ The Hindu, Ungated Sunday briefing). No new research, no new stories.
     firms to shun US-blacklisted companies. 35. Germany steps up protection
     for a drone maker building for Ukraine.
 
-## Deliberately left out (DATE CHECK box) — unchanged from v4
+## Deliberately left out (DATE CHECK box) — unchanged from v5
 
 Saturday's news: the Kunar school blast, the Los Angeles quake, the
 Macy's parade, the Davis Cup semi-final, the Karachi collapse, Black
 Friday's tallies. Correction: Russia's 1,246-drone claim was Saturday's
 news — it is not on this page.
 
-## Numbers strip (6, each tied to a pictured story) — unchanged from v4
+## Numbers strip (6, each tied to a pictured story) — unchanged from v5
 
 - 38.7M — Spain's eligible voters (#2)
 - 7,434,677 — Taiwan referendum YES votes (#3)
@@ -107,7 +109,7 @@ news — it is not on this page.
 - 4.3% — US Q3 growth, revised up (#10)
 - $96.57 — Brent crude price, OPEC+ meets today (#13)
 
-## Regions — unchanged from v4
+## Regions — unchanged from v5
 
 EUROPE 10 · ASIA 7 · MIDDLE EAST 8 · AMERICAS 6 · AFRICA 1 · SPORT 1 ·
 WORLD 1 · OCEANIA 1 = 35.
