@@ -22,7 +22,7 @@ the page; older news appears only in the DATE CHECK exclusion box.
 | 10 | Black Friday: $13.1bn | SAT | CONFIRMED | Adobe / Reuters | US online Black Friday sales hit a record $13.1bn, +11.1%, beating Adobe's $12.9bn forecast. |
 | 11 | Myanmar school strike | SAT | REPORTED | Reuters / NUG claim | Strike on a school + monastery compound in Sinbaungwe, Magway, Thu; FIRST REPORTED Sat; 30+ killed including an infant and schoolchildren. |
 | 12 | France in recession | SAT | REPORTED | Le Monde / INSEE | S&P cuts France's credit outlook as the country slides into technical recession (Q3 GDP −0.2%, Q2 revised negative; deficit 5.6% of GDP). The recession was announced Fri — the Saturday news is the S&P cut. |
-| 13 | Victoria: Labor loses | SAT | CONFIRMED | ABC / Reuters | Labor loses after 12 years in Victoria, Australia; Coalition landslide; Jacinta Wilson becomes first elected female premier. |
+| 13 | Victoria: Labor loses | SAT | CONFIRMED | ABC / Reuters | Labor loses after 12 years in Victoria, Australia; Coalition landslide; Jess Wilson becomes first elected female premier. |
 
 ## Briefs (27, one line each)
 

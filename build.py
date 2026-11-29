@@ -458,7 +458,7 @@ PICTURED = [
     (10, "blackfriday", "BLACK FRIDAY: $13.1BN", "US online sales hit a record $13.1bn, +11.1%, beating Adobe's $12.9bn forecast.", "SAT", "CONFIRMED", "Adobe / Reuters", "AMERICAS"),
     (11, "myanmar", "MYANMAR SCHOOL STRIKE", "Strike on a school + monastery compound in Sinbaungwe, Magway: 30+ killed, incl. an infant and schoolchildren.", "SAT", "REPORTED", "Reuters / NUG", "ASIA-PACIFIC"),
     (12, "france", "FRANCE IN RECESSION", "S&P cuts France's credit outlook as the country slides into technical recession: Q3 GDP -0.2%, deficit 5.6% of GDP.", "SAT", "REPORTED", "Le Monde / INSEE", "EUROPE"),
-    (13, "victoria", "VICTORIA: LABOR LOSES", "Labor loses after 12 years in Victoria, Australia; Coalition landslide. Jacinta Wilson becomes first elected female premier.", "SAT", "CONFIRMED", "ABC / Reuters", "ASIA-PACIFIC"),
+    (13, "victoria", "VICTORIA: LABOR LOSES", "Labor loses after 12 years in Victoria, Australia; Coalition landslide. Jess Wilson becomes first elected female premier.", "SAT", "CONFIRMED", "ABC / Reuters", "ASIA-PACIFIC"),
 ]
 
 # (place, headline, day, status, source, region)
