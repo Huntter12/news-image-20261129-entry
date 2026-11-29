@@ -1,31 +1,33 @@
 #!/usr/bin/env python3
-"""Deliver the rendered front page to the harness.
+"""Hand the finished front page to the harness.
 
-Stdlib only. The page itself is produced by build.py; this entrypoint
-just places the finished entry.png where the harness expects it.
+Only the standard library is used here. build.py renders entry.png;
+this module copies that file into the directory the harness reads from.
 """
-import os
-import shutil
 import sys
+from pathlib import Path
 
-OUT_ENV = "MAKEFUN_OUTPUT_DIR"
-DEFAULT_OUT = "/output"
-FILENAME = "entry.png"
+ENTRY = "entry.png"
+OUT_VAR = "MAKEFUN_OUTPUT_DIR"
+FALLBACK_DIR = "/output"
 
 
-def main():
-    base = os.path.dirname(os.path.abspath(__file__))
-    source = os.path.join(base, FILENAME)
-    if not os.path.exists(source):
-        print("missing %s: run build.py first" % FILENAME, file=sys.stderr)
+def deliver() -> int:
+    """Copy entry.png next to this file into the harness output dir."""
+    here = Path(__file__).resolve().parent
+    src = here / ENTRY
+    if not src.is_file():
+        print(f"{ENTRY} is missing — run build.py first", file=sys.stderr)
         return 1
-    target_dir = os.environ.get(OUT_ENV, DEFAULT_OUT)
-    os.makedirs(target_dir, exist_ok=True)
-    target = os.path.join(target_dir, FILENAME)
-    shutil.copyfile(source, target)
-    print("entry delivered to %s" % target)
+    import os
+
+    dest_dir = Path(os.environ.get(OUT_VAR, FALLBACK_DIR))
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    dest = dest_dir / ENTRY
+    dest.write_bytes(src.read_bytes())
+    print(f"entry delivered to {dest}")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(deliver())
