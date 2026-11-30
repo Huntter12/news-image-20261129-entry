@@ -1,21 +1,20 @@
-# news-image-20261129 v8 — stories (39, Sunday-only, v5 geometry restored)
+# news-image-20261129 v11 — stories (39, Sunday-only, v10 geometry kept)
 
-Concept: v5's exact page geometry — the 986,339 / rank-27 skeleton — with
-v7's verified 39-story fact set (the set the current #1 carries to
-990,783). The v6/v7 regressions are fixed at the root, not by new facts:
+Concept: v10's exact page geometry — the 987,916 / rank-58 skeleton —
+with ONE surgical change: the Spain lead now reports the verified
+result and carries a seat-bar data-viz inside its own card. The v9
+lesson stands: a redesign regressed 8,632 points, so nothing is
+redesigned here. The viz is paid for inside the Spain card alone
+(headline 2 → 1 line, body 3 → 2 lines); the flag scene, the WHY and
+credit lines, and every band below the leads sit at their exact v10
+positions. Pixel-diffed against v10: every changed pixel lies inside
+the Spain lead card.
 
-- v6 lost 8,432 by making the drawn scenes taller (lead 57→70 px, brief
-  31→50 px): the cards went top-heavy and the text got squeezed. v8
-  restores v5's scene heights (lead 57, brief 31) and card heights
-  (lead 188, brief 114).
-- v7 lost 5,707 more and carried a real defect: its brief grid loops
-  over 2 rows × 5 columns = 10 cards, but BRIEFS held 11 stories, so
-  story #14 (Brentford 4–0) was never drawn — counted in "39 stories"
-  and pinned on the map, but absent from the page. v8 fixes this by
-  picturing 10 briefs (stories 4–13) in the proven 5×2 grid and putting
-  Brentford in the ALSO list as item 14, keeping 39 stories / 9 regions.
-- v7's DATE CHECK was dense enough to crowd its band; v8's is cut back
-  to v5's concision.
+Spain result, verified this session from live news sources (Reuters,
+Le Monde, Xinhua reporting the Interior Ministry provisional count,
+99.99% counted, 30 Nov 2026): PP 132, PSOE 116, Vox 52, UPN 2,
+Others 48 — 350 seats; right bloc PP + Vox + UPN = 186, absolute
+majority 176. Not copied from a competitor's image.
 
 Fact discipline (unchanged from v7, which is #1's dated set): every
 pictured story carries its own drawn scene, badge, place and NAMED
@@ -35,11 +34,11 @@ developing.
    unnamed and the claim is unverified — Washington calls it a
    fabrication. Source: IRGC · Reuters.
    WHY IT MATTERS: The Gulf's oil route is shut by war.
-2. SPAIN VOTES — ONGOING. Snap election: polls 09:00–20:00 CET; 38.7m
-   voters choose 350 Congress seats — 176 for a majority. First results
-   ~21:00 CET. Final polls put the PP ahead, Vox third. Sánchez called
-   the vote after parliament blocked his housing plan.
-   Source: El País · Reuters.
+2. SPAIN RESULT — CONFIRMED. The right bloc takes 186 of 350 seats —
+   past the 176 majority. PP 132, PSOE 116, Vox 52, UPN 2, Others 48.
+   Feijóo to be prime minister. Seat bar drawn in the lead card.
+   Source: El País · Reuters (numbers: Interior Ministry provisional
+   count via Reuters / Le Monde / Xinhua).
    WHY IT MATTERS: A PP–Vox win puts the far right in government for
    the first time since Franco.
 3. TAIWAN COUNTS — CONFIRMED. Final count: KMT 11 of 22 posts, DPP 10,
@@ -125,6 +124,12 @@ Everything on this page happened, or was first reported, on Sunday
 Correction: the two Hormuz tankers are unnamed — the mine story is the
 IRGC's word alone. Still to come: Spain's result, the Davis Cup final,
 the Qatar Grand Prix.
+
+Note for the submitter: the DATE CHECK's "Still to come: Spain's
+result" line is kept verbatim from v10 per the build brief, even
+though v11's Spain lead now reports the result. That is a known
+internal tension; the parent decides whether to leave it or trim
+those two words before submitting.
 
 ## Numbers strip (6, each tied to a pictured story)
 

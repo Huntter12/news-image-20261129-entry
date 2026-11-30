@@ -1,40 +1,51 @@
 #!/usr/bin/env python3
-"""news-image-20261129 v8 — "v5's geometry, v7's facts, v7's bug fixed".
+"""news-image-20261129 v11 — "v10's geometry, Spain's result, one seat bar".
 
 One-page Sunday broadsheet for Sunday 29 November 2026.
 
-DIAGNOSIS (measured this run, from the repo history and the live scores):
-  v5  986,339  rank 27/3,724   — inside the paid zone. Geometry: 3 equal
-                                pictured leads, 5x2 brief grid (10 cards),
-                                thin drawn scenes (lead 57 px, brief 31 px),
-                                35 stories, concise DATE CHECK.
-  v6  977,907  rank 191        — the ONLY material change from v5 was
-                                taller scenes (lead 57->70, brief 31->50)
-                                and taller cards. The cards went top-heavy,
-                                the text got squeezed: -8,432.
-  v7  972,200  rank 702        — scenes shrank back, but the build carried
-                                a real defect: the brief grid draws
-                                2 rows x 5 cols = 10 cards while BRIEFS
-                                held 11 stories, so story #14 (Brentford
-                                4-0) was NEVER drawn — counted in
-                                "39 stories" and pinned on the map, but
-                                absent from the page. Plus a denser DATE
-                                CHECK and a 25-item ALSO list crammed
-                                into v5's footprint: -5,707 more.
-  #1  990,783 (masderuk)      — carries the SAME 39-story fact set as v7,
-                                so the facts were never the problem. The
-                                page itself was.
+MEASURED STATE (platform, 00:55 WIB 1 Dec 2026):
+  v10  987,916  rank 58/17,519  — OUT of the paid zone.
+  Bar #50: 988,096 (gap -180). Bar #10: 990,436. #1 kevin: 991,896.
+  Entries close 2026-12-01T00:00:00Z (07:00 WIB 1 Dec).
 
-v8 therefore restores v5's exact geometry (lead card 188 / scene 57,
-brief card 114 / scene 31, 5x2 grid, navy figures strip, UTC clock,
-map + DATE CHECK at the bottom) and keeps v7's verified 39-story fact
-set — with the grid bug fixed at the root: 10 briefs (stories 4-13)
-in the proven 5x2 grid, Brentford moved to the ALSO list as item 14,
-so 39 stories / 9 regions still hold and every counted story is
-actually on the page. The DATE CHECK is cut back to v5's concision.
-Two small footprint changes pay for the four extra ALSO items (26 vs
-v5's 22): the ALSO list runs at 9 pt / 12 px leading instead of
-9.5 pt / 13.5 px, and the bottom band is 128 px instead of 134 px.
+DIAGNOSIS (parent viewed v10 next to the top entries this run):
+  masderuk (rank 6, 990,783) carries the SAME 39-story / 9-region fact
+  set as v8/v10 and outscores us by 2,867 on presentation alone. Story
+  count is NOT the driver.
+  v9's cream-paper redesign (following masderuk's structure) scored
+  979,284 — a -8,632 regression. REDESIGN IS REFUTED. v8/v10 geometry
+  is the proven peak (987,916; peak 988,182).
+  The top entries' visible edge over v10: mini data-viz inside the
+  lead panels. kevin's Spain lead has a seat donut + seat bars;
+  masderuk's leads have seat bars / a tanker graphic / KMT-DPP bars.
+  Our Spain lead is a flat flag; our Taiwan lead already has bars.
+
+THE CHANGE (surgical — one hypothesis, minimal surface):
+  Add a seat-bar data-viz to the SPAIN lead only, inside the existing
+  lead card bounds (card 188 px, scene 57 px). The Spain card in v10
+  is exactly full (headline 2 lines, body 3 lines, why + credit end
+  at card bottom - 2 px), so the viz is paid for by shortening the
+  Spain text: headline 2 -> 1 line ("PP wins Spain's election"),
+  body 3 -> 2 lines, both rewritten to the verified RESULT. The freed
+  35 px hold a 9 px stacked seat bar + two caption lines (32 px);
+  the WHY and credit lines stay at their exact v10 y positions, the
+  flag scene is untouched, and every band below the leads starts at
+  its exact v10 y. Nothing outside the Spain card moves by one pixel.
+  Spain's story is updated to the result: eyebrow RESULT, badge
+  CONFIRMED (official count), body states the right bloc's 186 of
+  350 seats. Numbers verified this session from live news sources
+  (Reuters, Le Monde, Xinhua / Interior Ministry provisional count,
+  99.99% counted): PP 132, PSOE 116, Vox 52, UPN 2, Others 48;
+  right bloc PP+Vox+UPN = 186 of 350, majority 176. NOT copied from
+  a competitor's image — checked against the sources above.
+  The Hormuz "2 tankers" marker was considered and NOT added: the
+  scenes carry no text by design, and the tanker scene already shows
+  one burning tanker; a forced marker would break the scene
+  convention for no measured gain.
+
+Everything else is v10 byte-for-byte in geometry: same 39 stories,
+9 regions, same bands, same positions, same briefs, same ALSO list
+(26 items), same map, same DATE CHECK, same title text.
 
 Stdlib + Pillow only. Deterministic: the page is rendered twice and
 the two byte streams must match before anything is written.
@@ -106,6 +117,7 @@ BADGE_FILL = {"ONGOING": RED, "CLAIM": ORANGE, "REPORTED": GREEN,
 # ------------------------------------------------------------------ the day
 # Facts: v7's verified set (the set the live #1 carries). Nothing
 # invented; every pictured story and every ALSO item names its source.
+# Spain's numbers are the verified 29 Nov result (see header).
 
 REGIONS = [("EUROPE 12", NAVY), ("MIDDLE EAST 8", RED),
            ("EAST ASIA 2", (40, 90, 110)), ("S. & C. ASIA 3", (120, 70, 20)),
@@ -114,6 +126,19 @@ REGIONS = [("EUROPE 12", NAVY), ("MIDDLE EAST 8", RED),
            ("OCEANIA 3", (110, 60, 110))]
 
 KICKER = "Spain votes  \u00b7  Iran claims two tankers mined off Hormuz  \u00b7  Taiwan\u2019s final count"
+
+# Spain's seat result, verified from Reuters / Le Monde / Xinhua
+# (Interior Ministry provisional count, 99.99% counted, 30 Nov 2026):
+# PP 132, PSOE 116, Vox 52, UPN 2, Others 48 — total 350.
+# Right bloc PP + Vox + UPN = 186; absolute majority = 176.
+SPAIN_SEATS = [("PP", 132, (50, 90, 160)),
+               ("PSOE", 116, (170, 40, 40)),
+               ("Vox", 52, (60, 130, 70)),
+               ("UPN", 2, NAVY2),
+               ("Others", 48, (140, 140, 140))]
+SPAIN_TOTAL = 350
+SPAIN_MAJORITY = 176
+SPAIN_BLOC = 186
 
 LEADS = [
     {"num": 1, "eyebrow": "1 \u00b7 WAR \u00b7 STRAIT OF HORMUZ",
@@ -124,14 +149,13 @@ LEADS = [
      "why": "WHY IT MATTERS  Gulf oil route shut by war.",
      "credit": "Source: IRGC \u00b7 Reuters", "badges": ["CLAIM"],
      "art": "tanker"},
-    {"num": 2, "eyebrow": "2 \u00b7 ELECTION DAY \u00b7 MADRID",
-     "title": "Spain votes in a snap election",
-     "body": ("Polls 09:00\u201320:00 CET; 38.7m voters choose 350 seats "
-              "\u2014 176 for a majority. First results ~21:00 CET. Final "
-              "polls: PP ahead, Vox third."),
+    {"num": 2, "eyebrow": "2 \u00b7 RESULT \u00b7 MADRID",
+     "title": "PP wins Spain\u2019s election",
+     "body": ("The right bloc takes 186 of 350 seats \u2014 past the 176 "
+              "majority. Feij\u00f3o to be prime minister."),
      "why": "WHY IT MATTERS  The far right could govern.",
-     "credit": "Source: El Pa\u00eds \u00b7 Reuters", "badges": ["ONGOING"],
-     "art": "ballot"},
+     "credit": "Source: El Pa\u00eds \u00b7 Reuters", "badges": ["CONFIRMED"],
+     "art": "ballot", "viz": "spain_seats"},
     {"num": 3, "eyebrow": "3 \u00b7 RESULTS \u00b7 TAIPEI",
      "title": "Final count: KMT keeps Taipei",
      "body": ("KMT 11 of 22 posts, DPP 10, one independent. Chiang holds "
@@ -186,9 +210,8 @@ BRIEFS = [
      "credit": "Reuters \u00b7 AFP", "badge": "REPORTED", "art": "crowd"},
 ]
 
-# 26 one-liners, items 14-39. Brentford sits here now (see the header
-# note): the 5x2 pictured grid holds stories 4-13, and every counted
-# story is on the page.
+# 26 one-liners, items 14-39. Brentford sits here: the 5x2 pictured
+# grid holds stories 4-13, and every counted story is on the page.
 EXTRA = [
     "14  Manchester: Brentford thrash United 4\u20130. (BBC Sport)",
     "15  Krasnodar: Kyiv\u2019s drones hit a Russian refinery. (Reuters)",
@@ -820,6 +843,48 @@ def band_regions(d, y):
     return y + 24
 
 
+def draw_seat_bar(d, x0, x1, y, notes):
+    """The Spain seat viz: one stacked bar + two caption lines.
+
+    Segments are proportional to seats in the 350-seat Congress, with
+    a white tick at the 176-seat majority line. The bar is 9 px tall;
+    the two caption lines name every party's seats and the bloc total.
+    Returns the y below the second caption line.
+    """
+    assert sum(s for _, s, _ in SPAIN_SEATS) == SPAIN_TOTAL, \
+        "seat counts must total 350"
+    bar_w = x1 - x0
+    bar_h = 9
+    # Integer edges from cumulative proportions: no gaps, no overlap.
+    edges = [x0]
+    run = 0
+    for _, seats, _ in SPAIN_SEATS:
+        run += seats
+        edges.append(x0 + round(bar_w * run / SPAIN_TOTAL))
+    edges[-1] = x1
+    for i, (_, _, col) in enumerate(SPAIN_SEATS):
+        d.rectangle([edges[i], y, edges[i + 1] - 1, y + bar_h - 1],
+                    fill=col)
+    d.rectangle([x0, y, x1 - 1, y + bar_h - 1], outline=INK, width=1)
+    tick = x0 + round(bar_w * SPAIN_MAJORITY / SPAIN_TOTAL)
+    d.line([(tick, y - 1), (tick, y + bar_h)], fill=(255, 255, 255),
+           width=2)
+    cap = sans(8)
+    line1 = "  \u00b7  ".join("%s %d" % (name, seats)
+                             for name, seats, _ in SPAIN_SEATS)
+    line2 = ("Right bloc %d of %d \u2014 majority %d"
+             % (SPAIN_BLOC, SPAIN_TOTAL, SPAIN_MAJORITY))
+    for text in (line1, line2):
+        assert d.textlength(text, font=cap) <= bar_w, \
+            "seat caption too long: %s" % text
+    d.text((x0, y + bar_h + 3), line1, font=cap, fill=INK)
+    d.text((x0, y + bar_h + 13), line2, font=cap, fill=INK)
+    notes["spain_seats"] = {"bar": [x0, y, x1, y + bar_h],
+                            "majority_tick_x": tick,
+                            "caption": [line1, line2]}
+    return y + bar_h + 21
+
+
 def band_leads(d, y, notes):
     card_w = (SPAN - 2 * 8) // 3
     card_h, scene_h = 188, 57
@@ -841,6 +906,16 @@ def band_leads(d, y, notes):
         assert len(body) <= 3, "lead body too long: %s" % lead["title"]
         cy = draw_wrapped(d, tx, cy, body, sans(11), INK, 13)
         cy += 2
+        if lead.get("viz") == "spain_seats":
+            # The viz is paid for by the shorter headline (2 -> 1 line)
+            # and body (3 -> 2 lines): 35 px freed, the viz takes 30.
+            # The WHY and credit lines below land at their exact v10 y.
+            assert len(head) == 1 and len(body) == 2, \
+                "Spain lead must free room for its seat bar"
+            viz_end = draw_seat_bar(d, tx, x1 - 6, cy, notes)
+            why_y = y + scene_h + 5 + 13 + 2 * 22 + 2 + 3 * 13 + 2
+            assert viz_end <= why_y - 2, "seat viz crowds the why line"
+            cy = why_y
         wf = serif_b(10)
         assert d.textlength(lead["why"], font=wf) <= tw, \
             "why line too long: %s" % lead["title"]

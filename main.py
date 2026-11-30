@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Deliver the finished front page to the harness.
+"""Hand the finished front page to the harness.
 
 build.py renders entry.png next to this file; this entrypoint copies
 that file into the directory the harness reads from. Standard library
-only; nothing is rendered here, so the bytes are exactly the ones
+only — nothing is rendered here, so the bytes are exactly the ones
 build.py produced (and verified deterministic).
 """
 import os
