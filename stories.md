@@ -122,14 +122,12 @@ genocide ruling is background, not today's news.
 Everything on this page happened, or was first reported, on Sunday
 29 November 2026.
 Correction: the two Hormuz tankers are unnamed — the mine story is the
-IRGC's word alone. Still to come: Spain's result, the Davis Cup final,
+IRGC's word alone. Still to come: the Davis Cup final,
 the Qatar Grand Prix.
 
-Note for the submitter: the DATE CHECK's "Still to come: Spain's
-result" line is kept verbatim from v10 per the build brief, even
-though v11's Spain lead now reports the result. That is a known
-internal tension; the parent decides whether to leave it or trim
-those two words before submitting.
+Note: the DATE CHECK's "Still to come" line was trimmed by the parent
+before submitting (removed "Spain's result") because v11's Spain lead
+now reports the result — keeping it would contradict the lead.
 
 ## Numbers strip (6, each tied to a pictured story)
 

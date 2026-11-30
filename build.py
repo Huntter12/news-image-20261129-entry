@@ -262,8 +262,8 @@ LEFT_OUT = [
     "Everything here happened, or was first reported, on Sunday "
     "29 November 2026.",
     "Correction: the two Hormuz tankers are unnamed \u2014 the mine story "
-    "is the IRGC\u2019s word alone. Still to come: Spain\u2019s result, the "
-    "Davis Cup final, the Qatar Grand Prix.",
+    "is the IRGC\u2019s word alone. Still to come: the Davis Cup "
+    "final, the Qatar Grand Prix.",
 ]
 LEGEND = ("HOW SURE:  CONFIRMED = official count \u00b7 REPORTED = a named "
           "outlet \u00b7 CLAIM = one side\u2019s word \u00b7 OFFICIAL = an "
